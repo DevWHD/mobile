@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Vianna Móveis",
+    "slug": "vianna-moveis",
+    "version": "1.0.0",
+    "description": "App de móveis Vianna Móveis - Compre móveis de qualidade",
+    "owner": "seu_usuario_expo",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.viannamoveis.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.viannamoveis.app"
+    },
+    "scheme": "viannamoveis",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  }
+}
